@@ -1,0 +1,92 @@
+{
+    "100": {
+        "Name": "Aditi Tiwari",
+        "Marks": {
+            "Mathematics": 55,
+            "Physics": 60,
+            "Chemistry": 75,
+            "English": 64,
+            "Computer Science": 70
+        }
+    },
+    "101": {
+        "Name": "Akshat Gupta",
+        "Marks": {
+            "Mathematics": 48,
+            "Physics": 45,
+            "Chemistry": 60,
+            "English": 72,
+            "Computer Science": 82
+        }
+    },
+    "102": {
+        "Name": "Avni Agrawal",
+        "Marks": {
+            "Mathematics": 84,
+            "Physics": 76,
+            "Chemistry": 80,
+            "English": 90,
+            "Computer Science": 91
+        }
+    },
+    "103": {
+        "Name": "Diksha Chouhan",
+        "Marks": {
+            "Mathematics": 65,
+            "Physics": 72,
+            "Chemistry": 50,
+            "English": 79,
+            "Computer Science": 54
+        }
+    },
+    "104": {
+        "Name": "Divya Verma",
+        "Marks": {
+            "Mathematics": 65,
+            "Physics": 73,
+            "Chemistry": 80,
+            "English": 69,
+            "Computer Science": 65
+        }
+    },
+    "105": {
+        "Name": "Gaurav Kulkarni",
+        "Marks": {
+            "Mathematics": 86,
+            "Physics": 82,
+            "Chemistry": 90,
+            "English": 94,
+            "Computer Science": 95
+        }
+    },
+    "106": {
+        "Name": "Hemandri Singh",
+        "Marks": {
+            "Mathematics": 40,
+            "Physics": 42,
+            "Chemistry": 51,
+            "English": 59,
+            "Computer Science": 65
+        }
+    },
+    "107": {
+        "Name": "Jia Verma",
+        "Marks": {
+            "Mathematics": 46,
+            "Physics": 50,
+            "Chemistry": 39,
+            "English": 52,
+            "Computer Science": 60
+        }
+    },
+    "108": {
+        "Name": "Kavya Jain",
+        "Marks": {
+            "Mathematics": 42,
+            "Physics": 61,
+            "Chemistry": 77,
+            "English": 51,
+            "Computer Science": 64
+        }
+    }
+}
